@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+body{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+/* 
+@theme{
+    --color-*:initial;
+    --color-white:#fff;
+    --color-purple:#3f3cbb;
+    --color-midnight:#1231063;
+    --color-tahiti:#3ab7bf;
+    --color-bermuda:#78dcca;
+}
+
+@layer base{
+    h1{
+        @apply text-4xl text-purple text-center bg-bermuda max-w-100 mx-auto;
+    }
+
+    p{
+        @apply text-2xl border-2 h-100 max-w-80 mx-auto;
+    }
+}
+    */
