@@ -2,58 +2,60 @@ import React from "react";
 
 export default function Contact() {
   return (
-    <div className="grid grid-cols-[1000px] mt-[50px]  p-10 justify-center  max-sm:grid-cols-1">
-      <h1 className="text-4xl tracking-[5px]">Contact</h1>
-      <p className=" mt-10">
-        We offer full-service catering for any event, large or small. We
-        understand your needs and we will cater the food to satisfy the biggerst
-        criteria of them all, both look and taste. Do not hesitate to contact
-        us.
-      </p>
-      <h1 className=" mt-5  text-gray-600 text-lg text-bold">
-        Catering Service, 42nd Living St, 43043 New York, NY
-      </h1>
-      <p className=" mt-5">
+    <div className="max-sm:grid-cols-1">
+      <div className=" my-6 px-8  p-10 justify-center  max-sm:grid-cols-1">
+        <h1 className="text-2xl tracking-[5px]">Contact</h1>
+        <hr className="border-gray-200  mt-4" />
+        <p className=" mt-10">
+          Lets get in touch and talk about your next project.
+        </p>
+
+        <div className="space-y-5">
+          <div className="border-1 border-gray-300 mt-10 rounded-lg ">
+            <input
+              type="text"
+              placeholder="Name"
+              className="w-full border-b-transparent p-2 rounded-lg"
+            />
+          </div>
+
+          <div className="border-1 border-gray-300 rounded-lg ">
+            <input
+              type="Email"
+              placeholder="Email"
+              class=" w-full border  border-transparent  rounded-lg p-2 "
+            />
+          </div>
+
+          <div className="border-1 border-gray-300 rounded-lg">
+            <input
+              type="text"
+              Name="Subject"
+              placeholder="Subject"
+              class="w-full  border-b-2 border border-transparent rounded-lg p-2"
+            />
+          </div>
+
+          <div className="border-1 border-gray-300 rounded-lg ">
+            <input
+              type="text"
+              placeholder="Comment"
+              class="w-full  border-2 border-transparent rounded-lg p-2 "
+            />
+          </div>
+        </div>
+
+        <button className="hover:bg-gray-300 mt-10  ml-[5px] text-start bg-black text-white w-40 px-2 py-2">
+          SEND MESSAGE
+        </button>
+        <div className="mt-11">
+          <img src="https://www.w3schools.com/w3images/map.jpg" alt="" />
+        </div>
+      </div>
+      <h1 className=" text-white bg-black p-15 text-center text-2xl max-sm:w-full">
         {" "}
-        You can also contact us by phone 00553123-2323 or email
-        catering@catering.com, or you can send us a message here:
-      </p>
-      <div className="border-b-1 border-gray-300 ">
-        <input
-          type="text"
-          placeholder="Name"
-          className="w-full border-b-transparent px-3 py-5  mt-5 mr-15 rounded-lg"
-        />
-      </div>
-
-      <div className="border-b-1 border-gray-300 ">
-        <input
-          type="text"
-          placeholder="How Many People"
-          class=" w-full border  border-transparent px-3 py-5 mt-[15px]   rounded-lg focus:border-black "
-        />
-      </div>
-
-      <div className="border-b-1 border-gray-300 ">
-        <input
-          type="date"
-          Name="24-08-2025"
-          placeholder="24-08-2025  20:00"
-          class="w-full  border-b-2 border border-transparent rounded-lg px-3 py-4 mt-[15px]  focus:border-black "
-        />
-      </div>
-
-      <div className="border-b-1 border-gray-300 ">
-        <input
-          type="text"
-          placeholder="Message \ Special requirements"
-          class="w-full  border-b-2 border border-transparent rounded-lg px-3 py-4 mt-[15px]  focus:border-black "
-        />
-      </div>
-
-      <button className="hover:bg-gray-300 mt-10  ml-[5px] text-start bg-gray-200 w-40 px-3 py-4">
-        SEND MESSAGE
-      </button>
+        Power by R.K.M
+      </h1>
     </div>
   );
 }

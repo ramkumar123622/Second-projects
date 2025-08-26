@@ -2,12 +2,13 @@ import { createBrowserRouter } from "react-router-dom";
 
 import { RouterProvider } from "react-router-dom";
 
-import About from "./Pages/about/About";
-import Contact from "./Pages/contact/Contact";
 import RootLayOut from "./components/RootLayOut";
 import NotFound from "./Pages/not-found/NotFound";
-import Menu from "./Pages/menu/Menu";
+
 import Home from "./Pages/home/Home";
+import Project from "./Pages/project/Project";
+import About from "./Pages/about/About";
+import Contact from "./Pages/contact/Contact";
 
 export default function App() {
   const router = createBrowserRouter([
@@ -20,15 +21,15 @@ export default function App() {
           element: <Home />,
         },
         {
-          path: "about",
+          path: "/project",
+          element: <Project />,
+        },
+        {
+          path: "/about",
           element: <About />,
         },
         {
-          path: "menu",
-          element: <Menu />,
-        },
-        {
-          path: "contact",
+          path: "/contact",
           element: <Contact />,
         },
       ],
