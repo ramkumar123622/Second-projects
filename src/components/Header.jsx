@@ -2,7 +2,7 @@ import React from "react";
 import { NavLink } from "react-router";
 export default function Header() {
   return (
-    <div className=" bg-white px-8 py-4 shadow-lg flex justify-between items-center sticky top-0 max-sm:flex-wrap max-sm:justify-center ">
+    <div className=" bg-white px-8 py-4 shadow-lg flex justify-between items-center sticky top-0 max-sm:flex-wrap max-sm:justify-center max-w-full ">
       <div className=" flex gap-3">
         <h1 className="tracking-[5px] font-bold text-[15px]">BR</h1>
         <h1 className="tracking-[5px]  text-[15px]">Architects</h1>

@@ -1,5 +1,5 @@
 import AboutImage from "./AboutImage";
-
+import { Member } from "./Member";
 export default function About() {
   return (
     <div className=" px-10 my-15">
@@ -15,35 +15,19 @@ export default function About() {
         magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
         laboris nisi ut aliquip ex ea commodo consequat.
       </p>
-      <div className="grid grid-cols-[320px_320px_320px_320px] mt-12 justify-between max-sm:grid-cols-1 max-md:grid-cols-2 max-lg:grid-cols-3">
-        <AboutImage
-          name="John Doe"
-          proffession="CEO $ Founder"
-          intro="Phasellus eget enim eu lectus faucibus vestibulum. Suspendisse sodales pellentesque elementum"
-          botton="Contact"
-          image="https://www.w3schools.com/w3images/team2.jpg"
-        />
-        <AboutImage
-          name="Jane Doe"
-          proffession="Architect"
-          intro="Phasellus eget enim eu lectus faucibus vestibulum. Suspendisse sodales pellentesque elementum"
-          botton="Contact"
-          image="https://www.w3schools.com/w3images/team1.jpg"
-        />
-        <AboutImage
-          name="Mike Rose"
-          proffession="Electrical Engineer"
-          intro="Phasellus eget enim eu lectus faucibus vestibulum. Suspendisse sodales pellentesque elementum"
-          botton="Contact"
-          image="https://www.w3schools.com/w3images/team3.jpg"
-        />
-        <AboutImage
-          name="Dan Star"
-          proffession="Architect"
-          intro="Phasellus eget enim eu lectus faucibus vestibulum. Suspendisse sodales pellentesque elementum"
-          botton="Contact"
-          image="https://www.w3schools.com/w3images/team4.jpg"
-        />
+      <div className="grid max-sm:gap-10 max-md:gap-10 max-lg:gap-10 grid-cols-[320px_320px_320px_320px] mt-12 justify-between max-sm:grid-cols-1 max-md:grid-cols-2 max-lg:grid-cols-3">
+        {Member.map((Member) => {
+          return (
+            <AboutImage
+              key={Member.id}
+              image={Member.image}
+              name={Member.name}
+              proffession={Member.proffession}
+              button={Member.button}
+              bio={Member.bio}
+            />
+          );
+        })}
       </div>
     </div>
   );

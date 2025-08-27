@@ -1,5 +1,3 @@
-import React from "react";
-
 export default function ProjectImage({ label, image }) {
   return (
     <div className="relative p-2">
